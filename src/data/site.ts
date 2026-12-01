@@ -13,7 +13,7 @@ export const site = {
   location: 'Košice – Nad jazerom',
   email: 'jazero.skauting@gmail.com',
   organization: 'Slovenský skauting o.z.',
-  description: 'Dzive labute sú skautský zbor pre deti a mládež v Košiciach – Nad jazerom. Spoznajte naše družinovky, výpravy a letné tábory a zistite, ako sa pridať.',
+  description: 'Dzive labute ponúkajú skauting (scouting) pre deti a mládež v Košiciach – Nad jazerom. Spoznajte naše družinovky, výpravy a letný skautský tábor.',
   navigation: [
     { label: 'O nás', href: '#o-nas' },
     { label: 'Naša činnosť', href: '#co-robime' },
@@ -56,7 +56,7 @@ export const site = {
     items: [
       { photo: meetingsPhoto, alt: 'Skauti v rovnošatách pri spoločnej aktivite v klubovni.', title: 'Družinovky', tag: 'Naša pravidelné stretnutia', text: 'Pravidelné týždenné stretnutia v malých skupinkách, oddelené podľa veku. Stretnutia trvajú hodinu a pol a cez hry a aktivity naši skauti stabilne napredujú.' },
       { photo: tripsPhoto, alt: 'Skauti s batohmi kráčajú po horskej lúke.', title: 'Výpravy', tag: 'Výlety, exkurzie, chaty', text: 'Vyrážame do prírody, objavujeme nové miesta a zažívame dobrodružstvá na výletoch aj víkendových akciách.' },
-      { photo: campsPhoto, zoomPhoto: true, alt: 'Dúha nad stanmi skautského tábora.', title: 'Tábory', tag: 'Vrchol skautského roka', text: '100% život v prírode, 2 týždne bez elektroniky v lone prírody s najlepšími priateľmi zbehnú ako voda. Najdôležitejší skautský čas.' },
+      { photo: campsPhoto, zoomPhoto: true, alt: 'Dúha nad stanmi skautského tábora.', title: 'Letný skautský tábor', tag: 'Vrchol skautského roka', text: 'Na letnom stanovom tábore trávia deti a mladí zo zboru Dzive labute dva týždne v prírode bez elektroniky, so svojou družinou a priateľmi.' },
       { photo: communityPhoto, alt: 'Skauti a ich blízki na spoločnej fotografii pred dreveným prístreškom.', title: 'Komunita', tag: 'Sme súčasťou komunity', text: 'Cez dobrovoľníctvo a službu druhým sa sa snažíme aktívne zapájať do života komunity na sídlisku Nad jazerom aj v ďalších mestských častiach v ktorých pôsobíme.' },
     ],
   },
